@@ -1712,7 +1712,7 @@
         </div>
         <div class="three-sizes-row">
           <div class="field-label">3サイズ（任意）</div>
-          <input type="text" id="charThreeSizesInput" class="text-input" placeholder="例：B88 W58 H85（Fカップ）" value="${escapeHtml(char.threeSizes)}">
+          <input type="text" id="charThreeSizesInput" class="text-input" placeholder="例：バスト88 ウエスト58 ヒップ85" value="${escapeHtml(char.threeSizes)}">
         </div>
       `;
       nameAgeBlock.querySelector("#charNameInput").addEventListener("input", (e) => {
@@ -1996,6 +1996,8 @@
       if (isContinueMode) {
         lines.push("\n※これまでのあらすじの焼き直しや要約は冒頭に入れず、直前の流れを引き継いで自然な小説本文から書き始めてください。キャラクターの口調・一人称・関係性を一貫させてください。");
       }
+
+      lines.push("\n※本文はすべて自然な日本語のみで執筆してください。英単語・英語のフレーズ・アルファベット表記は一切使わず、外来語や固有名詞も必ずカタカナまたは日本語で表現してください。");
 
       return lines.join("\n");
     }
